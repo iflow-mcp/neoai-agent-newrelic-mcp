@@ -3,8 +3,8 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "iflow-mcp_neoai-agent-newrelic-mcp"
-version = "0.1.1"
+name = "iflow-mcp_neoai-agent-newrelic"
+version = "0.1.0"
 description = "New Relic MCP Server for monitoring and metrics"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -27,7 +27,7 @@ classifiers = [
 ]
 
 [project.scripts]
-iflow-mcp_neoai-agent-newrelic-mcp = "newrelic_mcp.cli:main"
+iflow-mcp_neoai-agent-newrelic = "newrelic_mcp.cli:main"
 
 [project.optional-dependencies]
 dev = [
