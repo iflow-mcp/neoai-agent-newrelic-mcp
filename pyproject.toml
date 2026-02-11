@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "iflow-mcp_neoai-agent-newrelic-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "New Relic MCP Server for monitoring and metrics"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -14,8 +14,8 @@ authors = [
 ]
 dependencies = [
     "mcp-server==0.1.4",
-    "requests==2.32.0",
-    "python-dotenv==1.0.0",
+    "requests>=2.32.3",
+    "python-dotenv>=1.0.1",
     "litellm==1.75.0",
     "httpx==0.28.1",
     "backoff==2.2.0",
